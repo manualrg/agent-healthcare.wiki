@@ -6,6 +6,7 @@ Welcome to the agent-healthcare wiki!
 Research oriented agents:
 * [OpenAI Deep Research](https://openai.com/index/introducing-deep-research/)
 * [NotebookLM](https://notebooklm.google/)
+
 General assistant agents:
 * [Claude Cowork](https://anthropic.skilljar.com/introduction-to-claude-cowork)
 * [Mans.ai](https://manus.im/docs/introduction/welcome)
