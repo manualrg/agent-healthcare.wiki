@@ -1,5 +1,3 @@
-Welcome to the agent-healthcare wiki!
-
 # Introduction
 
 ## State of the art of Autonomous Agents
@@ -35,6 +33,22 @@ The agent must provide specific features that general (commercial) agents cannot
 Other considerations:
 * Source data availability
 
+# Health care Agent 
 
+## Goal
 
+Allow the healthcare professional to conduct and ease structured advanced research on custom topics and then being able to extract and organize the insights into knowledge and actionable artifacts (documents, tables, plots, etc.)
+
+## Sources
+- Pubmed
+- General web search
+- Uploaded files
+
+## Use cases
+
+## Inspiration
+The main inspiration of the agent is NotebookLM, that allows to general web search in conjunction with local files and is aimed at understanding, summarizing and extracting insights from the source documents by generating grounded answers
+In addition, NotebookLM has some feature to connect directly to Pubmed and other valid sources
+
+Other are OpenAI Deep Research and Claude Science
 
